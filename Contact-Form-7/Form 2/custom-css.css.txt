@@ -1,0 +1,586 @@
+:root {
+    --cf7-background: #ebf8ff;
+    --cf7-primary-color: #3abcff;
+    --cf7-secondary-color: #ebf8ff;
+    --cf7-text-color: #333;
+    --cf7-white-color: #fff;
+    --cf7-border-secondary: #a6a6a6;
+    --cf7-submit-hover: #007aba;
+}
+
+/* ==========================================
+   FORM CONTAINER
+========================================== */
+
+.contact-form-two {
+    font-size: 16px;
+    font-family: "Roboto", sans-serif;
+    color: var(--cf7-text-color);
+    background-color: var(--cf7-white-color);
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    padding: 50px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.contact-form-two p {
+    margin: initial;
+    width: 100%;
+}
+
+/* ==========================================
+   HEADER TEXT STYLE
+========================================== */
+
+.contact-form-two .cf2-main-label {
+    display: block;
+    height: 50px;
+    color: var(--cf7-text-color);
+    font-size: 30px !important;
+    font-weight: 400 !important;
+    margin-bottom: 10px;
+}
+
+/* ==========================================
+   LABEL STYLES
+========================================== */
+
+.contact-form-two label {
+    line-height: 1.5;
+    color: var(--cf7-primary-color);
+    font-size: 16px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 600;
+    margin-bottom: 2px !important;
+    display: inline-block;
+}
+
+/* ==========================================
+   INPUT CUSTOMIZATION
+========================================== */
+
+.contact-form-two input[type="text"],
+.contact-form-two input[type="email"],
+.contact-form-two input[type="tel"] {
+    border: none !important;
+    border-radius: 0;
+    outline: none;
+    border-bottom: 1px solid var(--cf7-border-secondary) !important;
+    width: 100%;
+    font: 16px/1.6 "Roboto", sans-serif;
+    transition: border 0.3s linear;
+    padding: 0;
+    background: transparent;
+}
+
+.contact-form-two input[type="text"]:focus,
+.contact-form-two input[type="email"]:focus,
+.contact-form-two input[type="tel"]:focus {
+    outline: none !important;
+    border-bottom: 1px solid var(--cf7-primary-color) !important;
+    box-shadow: none !important;
+}
+
+/* ==========================================
+   INPUT FIELD LAYOUT
+========================================== */
+
+.contact-form-two p:has(label[for="cf2-first-name"]),
+.contact-form-two p:has(label[for="cf2-last-name"]),
+.contact-form-two p:has(label[for="cf2-email"]),
+.contact-form-two p:has(label[for="cf2-phone"]) {
+    display: block;
+    margin: 8px 0;
+    padding: 0;
+}
+
+.contact-form-two .cf2-name {
+    display: flex;
+    column-gap: 5%;
+    width: 100%;
+}
+
+.contact-form-two .cf2-first-box,
+.contact-form-two .cf2-last-box {
+    width: 100%;
+}
+
+/* ==========================================
+   LABEL POSITIONING & ICONS
+========================================== */
+
+.contact-form-two label[for="cf2-first-name"],
+.contact-form-two label[for="cf2-last-name"],
+.contact-form-two label[for="cf2-email"],
+.contact-form-two label[for="cf2-phone"] {
+    font-size: 16px !important;
+    position: relative !important;
+    font-weight: 600 !important;
+    padding-left: 20px;
+    margin-bottom: -10px;
+    margin-top: 20px;
+    line-height: 0.9;
+}
+
+.contact-form-two label[for="cf2-browser"],
+.contact-form-two label[for="cf2-gender"],
+.contact-form-two label[for="cf2-css"],
+.contact-form-two label[for="cf2-js"],
+.contact-form-two label[for="cf2-apps"],
+.contact-form-two label[for="cf2-sports"] {
+    display: block !important;
+    margin-bottom: -22px !important;
+    margin-top: 25px;
+    font-weight: 600 !important;
+}
+
+.contact-form-two label[for="cf2-css"] {
+    display: block;
+    padding-bottom: 8px !important;
+}
+
+/* Icons */
+.contact-form-two label[for="cf2-first-name"]::before,
+.contact-form-two label[for="cf2-last-name"]::before { content: "\f007"; }
+.contact-form-two label[for="cf2-email"]::before { content: "\f0e0"; margin-top: 1px !important; }
+.contact-form-two label[for="cf2-phone"]::before { content: "\f095"; transform: rotate(90deg); }
+
+.contact-form-two label[for="cf2-first-name"]::before,
+.contact-form-two label[for="cf2-last-name"]::before,
+.contact-form-two label[for="cf2-email"]::before,
+.contact-form-two label[for="cf2-phone"]::before {
+    font-family: "Font Awesome 5 Free";
+    font-weight: 900;
+    position: absolute;
+    font-size: 13px;
+    top: 0;
+    left: 0;
+    transition: all 0.2s linear;
+    line-height: 1;
+}
+
+/* ==========================================
+   SUBMIT BUTTON
+========================================== */
+
+.contact-form-two .cf2-submit {
+    width: 100% !important;
+    height: 50px;
+    outline: none !important;
+    border: none !important;
+    background-color: var(--cf7-primary-color) !important;
+    border-radius: 25px !important;
+    color: var(--cf7-white-color) !important;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-size: 16px !important;
+    font-weight: 700 !important;
+    letter-spacing: 2px;
+    margin: 20px auto 0 !important;
+    transition: background 0.3s linear;
+    display: block;
+}
+
+.contact-form-two input[type="submit"]:hover {
+    background: var(--cf7-submit-hover) !important;
+}
+
+/* ==========================================
+   FAVORITE BROWSER SELECT BOX
+========================================== */
+
+.contact-form-two .wpcf7-form-control-wrap:has(.cf2-browser) {
+    height: 45px !important;
+    position: relative;
+    display: flex;
+    width: 100%;
+}
+
+.contact-form-two .cf2-browser {
+    width: 100% !important;
+    padding: 0 15px;
+    font: 16px/1.6 "Roboto", sans-serif;
+    background: var(--cf7-secondary-color);
+    color: var(--cf7-text-color);
+    border: 1px solid var(--cf7-primary-color);
+    box-shadow: none;
+    height: 100%;
+    cursor: pointer;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+}
+
+.contact-form-two .cf2-browser option {
+    background: var(--cf7-secondary-color);
+}
+
+.contact-form-two .wpcf7-form-control-wrap:has(.cf2-browser)::before,
+.contact-form-two .wpcf7-form-control-wrap:has(.cf2-browser)::after {
+    content: "";
+    position: absolute;
+    top: 1px;
+    right: 1px;
+    bottom: 1px;
+    pointer-events: none;
+}
+
+.contact-form-two .wpcf7-form-control-wrap:has(.cf2-browser)::before {
+    width: 30px;
+    background: var(--cf7-primary-color);
+}
+
+.contact-form-two .wpcf7-form-control-wrap:has(.cf2-browser)::after {
+    width: 0;
+    height: 0;
+    right: 10px;
+    margin: auto;
+    border-style: solid;
+    border-width: 5px 5px 0;
+    border-color: var(--cf7-white-color) transparent transparent transparent;
+}
+
+.contact-form-two .cf2-browser:focus {
+    outline: none !important;
+    border: 1px solid var(--cf7-primary-color);
+}
+
+/* ==========================================
+   HIDE ORIGINAL INPUTS & RESET LIST SPACING
+========================================== */
+
+.contact-form-two .cf2-gender input[type="radio"],
+.contact-form-two .cf2-js input[type="radio"],
+.contact-form-two .cf2-css input[type="radio"],
+.contact-form-two .cf2-apps input[type="checkbox"],
+.contact-form-two .cf2-sports input[type="checkbox"],
+.contact-form-two .cf2-slider input[type="checkbox"] {
+    position: absolute;
+    left: -9999px;
+}
+
+.contact-form-two .cf2-gender .wpcf7-list-item,
+.contact-form-two .cf2-css .wpcf7-list-item,
+.contact-form-two .cf2-apps .wpcf7-list-item,
+.contact-form-two .cf2-sports .wpcf7-list-item,
+.contact-form-two .cf2-slider .wpcf7-list-item {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.contact-form-two .cf2-gender input[type="radio"] + .wpcf7-list-item-label,
+.contact-form-two .cf2-js input[type="radio"] + .wpcf7-list-item-label,
+.contact-form-two .cf2-apps input[type="checkbox"] + .wpcf7-list-item-label,
+.contact-form-two .cf2-sports input[type="checkbox"] + .wpcf7-list-item-label,
+.contact-form-two .cf2-slider input[type="checkbox"] + .wpcf7-list-item-label {
+    position: relative;
+    cursor: pointer;
+    color: var(--cf7-text-color);
+    font-size: 16px !important;
+    font-weight: 400 !important;
+    padding-left: 20px !important;
+    margin-right: 20px !important;
+}
+
+/* ==========================================
+   GENDER RADIO BUTTON
+========================================== */
+
+.contact-form-two .cf2-gender input[type="radio"] + .wpcf7-list-item-label {
+    padding-left: 25px !important;
+}
+
+.contact-form-two .cf2-gender input[type="radio"] + .wpcf7-list-item-label::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 18px;
+    height: 18px;
+    border: 1px solid var(--cf7-border-secondary);
+    border-radius: 50%;
+    box-sizing: border-box;
+}
+
+.contact-form-two .cf2-gender input[type="radio"] + .wpcf7-list-item-label::after {
+    content: "";
+    position: absolute;
+    top: 4px;
+    left: 4px;
+    width: 10px;
+    height: 10px;
+    background: var(--cf7-primary-color);
+    border-radius: 50%;
+    opacity: 0;
+    transition: all 0.2s linear;
+}
+
+.contact-form-two .cf2-gender input[type="radio"]:checked + .wpcf7-list-item-label::after {
+    opacity: 1;
+}
+
+/* ==========================================
+   JAVASCRIPT FRAMEWORK RADIO
+========================================== */
+
+.contact-form-two .cf2-js input[type="radio"] + .wpcf7-list-item-label {
+    display: inline-block;
+    padding: 15px 20px;
+    background: var(--cf7-secondary-color);
+    border: 1px solid var(--cf7-primary-color);
+    color: var(--cf7-text-color);
+    cursor: pointer;
+    transition: all 0.3s linear;
+}
+
+.contact-form-two .cf2-js input[type="radio"]:checked + .wpcf7-list-item-label {
+    background: var(--cf7-primary-color);
+    color: var(--cf7-white-color) !important;
+}
+
+.contact-form-two .cf2-js .wpcf7-list-item {
+    margin-left: 0 !important;
+    margin-right: -15px !important;
+}
+
+/* ==========================================
+   CSS FRAMEWORK RADIO
+========================================== */
+
+.contact-form-two .cf2-css {
+    display: inline;
+    line-height: 1.5;
+    background: var(--cf7-secondary-color);
+    border: 1px solid var(--cf7-primary-color);
+    padding: 25px 6px !important;
+}
+
+.contact-form-two .cf2-css input[type="radio"] + .wpcf7-list-item-label {
+    display: inline-block;
+    padding: 14px 12px;
+    margin: 0 2px;
+    color: var(--cf7-text-color);
+    font-size: 16px;
+    font-weight: 400;
+    cursor: pointer;
+    transition: all 0.3s linear;
+}
+
+.contact-form-two .cf2-css input[type="radio"]:checked + .wpcf7-list-item-label {
+    background: var(--cf7-primary-color);
+    color: var(--cf7-white-color);
+}
+
+/* ==========================================
+   FREQUENT APPS CHECKBOXES
+========================================== */
+
+.contact-form-two .cf2-apps input[type="checkbox"] + .wpcf7-list-item-label {
+    position: relative;
+    padding-left: 25px !important;
+}
+
+.contact-form-two .cf2-apps input[type="checkbox"] + .wpcf7-list-item-label::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 18px;
+    height: 18px;
+    border: 1px solid var(--cf7-border-secondary);
+    border-radius: 3px;
+    background: var(--cf7-white-color);
+}
+
+.contact-form-two .cf2-apps input[type="checkbox"] + .wpcf7-list-item-label::after {
+    content: "\f00c";
+    font-family: "Font Awesome 5 Free";
+    font-weight: 900;
+    position: absolute;
+    top: 2px;
+    left: 3px;
+    font-size: 12px;
+    color: var(--cf7-primary-color);
+    opacity: 0;
+    transform: scale(0);
+    transition: all 0.2s linear;
+}
+
+.contact-form-two .cf2-apps input[type="checkbox"]:checked + .wpcf7-list-item-label::after {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* ==========================================
+   SPORTS CHECKBOX
+========================================== */
+
+.contact-form-two .cf2-sports .wpcf7-list-item label {
+    display: inline-block !important;
+}
+
+.contact-form-two .cf2-sports input[type="checkbox"] + .wpcf7-list-item-label {
+    display: inline-block;
+    padding: 14px 20px;
+    margin-right: 5px !important;
+    margin-bottom: 15px !important;
+    background: var(--cf7-secondary-color);
+    border: 1px solid var(--cf7-primary-color);
+    color: var(--cf7-text-color);
+    font-weight: 400;
+    cursor: pointer;
+    transition: all 0.3s linear;
+}
+
+.contact-form-two .cf2-sports input[type="checkbox"]:checked + .wpcf7-list-item-label {
+    background: var(--cf7-primary-color);
+    color: var(--cf7-white-color);
+}
+
+/* ==========================================
+   SLIDER CHECKBOX
+========================================== */
+
+.contact-form-two .cf2-slider input[type="checkbox"] + .wpcf7-list-item-label {
+    position: relative;
+    display: flex;
+    padding-left: 55px !important;
+    margin-bottom: 15px;
+    font: 16px/1.6 "Roboto", sans-serif !important;
+    color: #000d !important;
+    cursor: pointer;
+}
+
+.contact-form-two p:has(.cf2-slider) {
+    display: inline-block;
+}
+
+.contact-form-two .cf2-slider input[type="checkbox"] + .wpcf7-list-item-label::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 45px;
+    height: 25px;
+    background: #cccccc;
+    border-radius: 35px;
+    border: none;
+}
+
+.contact-form-two .cf2-slider input[type="checkbox"] + .wpcf7-list-item-label::after {
+    content: "";
+    position: absolute;
+    top: 3px;
+    left: 4px;
+    width: 18px;
+    height: 18px;
+    background: #fff;
+    border-radius: 50%;
+    transition: all 0.35s linear;
+}
+
+.contact-form-two .cf2-slider input[type="checkbox"]:checked + .wpcf7-list-item-label::after {
+    left: 23px;
+}
+
+.contact-form-two .cf2-slider input[type="checkbox"]:checked + .wpcf7-list-item-label::before {
+    background: var(--cf7-primary-color);
+}
+
+.contact-form-two .cf2-slider .wpcf7-list-item label {
+    margin: 15px 0 !important;
+}
+
+/* ==========================================
+   RESPONSIVE DESIGN
+========================================== */
+
+@media (max-width: 840px) {
+    .contact-form-two {
+        width: 90% !important;
+    }
+}
+
+@media only screen and (max-width: 650px) {
+    .contact-form-two input[type="text"],
+    .contact-form-two input[type="email"],
+    .contact-form-two input[type="tel"] {
+        font-size: 14px;
+    }
+
+    .contact-form-two input[type="submit"] {
+        font-size: 14px;
+        height: 45px;
+    }
+
+    .contact-form-two {
+        width: 100%;
+        padding: 30px;
+    }
+}
+
+@media (max-width: 540px) {
+    .contact-form-two {
+        padding: 50px 10px;
+    }
+
+    .contact-form-two .cf2-name {
+        flex-direction: column;
+        column-gap: 0;
+    }
+
+    .contact-form-two .cf2-css input[type="radio"] + .wpcf7-list-item-label {
+        padding: 12px 8px;
+    }
+}
+
+@media (max-width: 490px) {
+    .contact-form-two .cf2-js .wpcf7-list-item {
+        margin: 5px;
+    }
+
+    .contact-form-two .cf2-css .wpcf7-list-item,
+    .contact-form-two .cf2-css .wpcf7-list-item label {
+        width: 100% !important;
+    }
+
+    .contact-form-two .cf2-css {
+        display: flex !important;
+        flex-direction: column !important;
+        flex-wrap: wrap !important;
+        justify-content: center;
+        align-items: stretch !important;
+        width: 100%;
+        font-size: 16px;
+        padding: 6px !important;
+    }
+
+    .contact-form-two .cf2-css .wpcf7-list-item-label {
+        padding: 20px 40px !important;
+    }
+
+    .contact-form-two .cf2-css .wpcf7-list-item {
+        padding: 5px 0 !important;
+        text-align: center;
+    }
+
+    .contact-form-two .cf2-css input[type="radio"]:checked + .wpcf7-list-item-label {
+        padding: 20px 60px;
+    }
+}
+
+@media (max-width: 360px) {
+    .contact-form-two .cf2-css input[type="radio"]:checked + .wpcf7-list-item-label {
+        padding: 20px 40px;
+    }
+
+    .contact-form-two .cf2-main-label {
+        margin-bottom: 20px;
+    }
+}
+.post-edit-link,
+.edit-link {
+    display: none !important;
+}

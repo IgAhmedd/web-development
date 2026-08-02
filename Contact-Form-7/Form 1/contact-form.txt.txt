@@ -1,0 +1,20 @@
+<div class="contact-form-one">
+
+<label for="cf1-name">Name</label>
+[text* your-name id:cf1-name class:cf1-name placeholder "John Doe"]
+
+<label for="cf1-company">Company Name</label>
+[text* company-name id:cf1-company class:cf1-company placeholder "Example.inc"]
+
+<label for="cf1-email">Email</label>
+[email* your-email id:cf1-email class:cf1-email placeholder "Johndoe@example.com"]
+
+<label for="cf1-phone">Phone Number</label>
+[tel* phone-number id:cf1-phone class:cf1-phone placeholder "+1 0000000000"]
+
+<label for="cf1-question">Question</label>
+[textarea* question id:cf1-question class:cf1-question placeholder "Please write down your question and query here"]
+
+[submit id:cf1-submit class:cf1-submit "Submit"]
+
+</div>

@@ -1,0 +1,59 @@
+<div class="contact-form-two">
+
+<label class="cf2-main-label">CSS3 Custom Form</label>
+
+<div class="cf2-name">
+
+    <div class="cf2-first-box">
+        <label for="cf2-first-name">First Name</label>
+        [text* first-name id:cf2-first-name class:cf2-first-name]
+    </div>
+
+    <div class="cf2-last-box">
+        <label for="cf2-last-name">Last Name</label>
+        [text* last-name id:cf2-last-name class:cf2-last-name]
+    </div>
+
+</div>
+
+<label for="cf2-email">Email</label>
+[email* your-email id:cf2-email class:cf2-email]
+
+<label for="cf2-phone">Phone</label>
+[phonetext* phone id:cf2-phone class:cf2-phone numberonly]
+
+<label for="cf2-browser">Favourite Browser?</label>
+[select* fav-browser id:cf2-browser class:cf2-browser
+"Google Chrome"
+"Mozilla Firefox"
+"Safari"
+"Microsoft Edge"]
+
+<label for="cf2-gender">Gender</label>
+[radio radio-gender id:cf2-gender class:cf2-gender use_label_element default:1 "Male" "Female"]
+
+<label for="cf2-js">Favourite JS Framework</label>
+[radio fav-js id:cf2-js class:cf2-js use_label_element default:1 "React" "Vue" "Angular"]
+
+<label for="cf2-css">Favourite CSS Framework</label>
+[radio fav-css id:cf2-css class:cf2-css use_label_element default:1 "Bootstrap" "Foundation" "Material Design"]
+
+<label for="cf2-apps">Which apps do you use frequently?</label>
+[checkbox frequent-apps id:cf2-apps class:cf2-apps use_label_element
+"Whatsapp"
+"Instagram"
+"Snapchat"
+"Tiktok"]
+
+<label for="cf2-sports">Sports?</label>
+[checkbox sports id:cf2-sports class:cf2-sports use_label_element
+"Football"
+"Cricket"
+"Golf"
+"Swimming"]
+
+[checkbox slider id:cf2-slider class:cf2-slider use_label_element "status"]
+
+[submit id:cf2-submit class:cf2-submit "Submit"]
+
+</div>

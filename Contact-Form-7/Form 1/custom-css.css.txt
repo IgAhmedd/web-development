@@ -1,0 +1,91 @@
+/* ==========================================
+   CONTACT FORM ONE ONLY
+========================================== */
+
+.contact-form-one{
+    width:60%;
+    margin:0 auto;
+}
+
+/* Labels */
+
+.contact-form-one label{
+    display:block;
+    margin-bottom:-20px;
+    font-family:'Poppins',sans-serif;
+    font-size:14px;
+}
+
+/* Text Fields */
+
+.contact-form-one .cf1-name,
+.contact-form-one .cf1-company,
+.contact-form-one .cf1-email,
+.contact-form-one .cf1-phone{
+    width:100%;
+    height:45px;
+    padding:10px;
+    margin-bottom:-5px;
+    border:1px solid #ccc;
+    border-radius:4px;
+    font-size:14px;
+    font-family:'Poppins',sans-serif;
+    box-sizing:border-box;
+}
+
+/* Textarea */
+
+.contact-form-one .cf1-question{
+    width:85%;
+    height:150px;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:4px;
+    font-size:14px;
+    font-family:'Poppins',sans-serif;
+    box-sizing:border-box;
+}
+
+/* Focus */
+
+.contact-form-one .cf1-name:focus,
+.contact-form-one .cf1-company:focus,
+.contact-form-one .cf1-email:focus,
+.contact-form-one .cf1-phone:focus,
+.contact-form-one .cf1-question:focus{
+    outline:none;
+    border:2px solid #ccc;
+}
+
+/* Placeholder */
+
+.contact-form-one input::placeholder,
+.contact-form-one textarea::placeholder{
+    font-size:12px;
+}
+
+/* Submit Button */
+
+.contact-form-one .cf1-submit{
+    background:#d9534f;
+    color:#fff;
+    padding:15px 40px;
+    border:none;
+    border-radius:3px;
+    cursor:pointer;
+    display:block;
+    margin:0 auto;
+    font-size:16px;
+    font-family:'Poppins',sans-serif;
+}
+
+.contact-form-one .cf1-submit:hover{
+    background:#c9302c;
+}
+
+/* Hide Edit Link */
+
+.post-edit-link,
+.edit-link{
+    display:none !important;
+}
